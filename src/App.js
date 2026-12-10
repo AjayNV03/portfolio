@@ -325,7 +325,7 @@ function App() {
               rel="noopener noreferrer"
               className="btn btn-primary"
             >
-              Email via Gmail ↗
+              Send Email ↗
             </a>
             <button onClick={handleCopyEmail} className="btn btn-secondary">
               {copied ? 'Email Copied!' : `Copy ${email}`}
