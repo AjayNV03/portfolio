@@ -4,6 +4,17 @@ import './App.css';
 function App() {
   const [copied, setCopied] = useState(false);
   const email = 'ajaynvijayan2004@gmail.com';
+  const gmailComposeUrl = [
+    'https://',
+    'mail',
+    '.',
+    'google',
+    '.com/mail/?view=cm&fs=1&to=',
+    email,
+    '&su=Portfolio%20Inquiry',
+  ].join('');
+
+
 
   const projects = [
     {
@@ -308,8 +319,13 @@ function App() {
             internships, collaborations, or project discussions.
           </p>
           <div className="hero-actions">
-            <a href={`mailto:${email}`} className="btn btn-primary">
-              Send Email
+            <a
+              href={gmailComposeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary"
+            >
+              Email via Gmail ↗
             </a>
             <button onClick={handleCopyEmail} className="btn btn-secondary">
               {copied ? 'Email Copied!' : `Copy ${email}`}
