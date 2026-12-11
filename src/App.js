@@ -207,6 +207,13 @@ function App() {
           >
             HackerRank
           </a>
+          <div className="hero-image-wrapper">
+            <img
+              src={`${process.env.PUBLIC_URL}/profile.jpg`}
+              alt="Ajay N Vijayan"
+              className="hero-avatar"
+            />
+          </div>
         </div>
       </header>
 
