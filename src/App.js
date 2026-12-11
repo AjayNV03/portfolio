@@ -199,6 +199,14 @@ function App() {
           >
             LinkedIn
           </a>
+          <a
+            href="https://www.hackerrank.com/profile/ajaynvijayan2004"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-secondary"
+          >
+            HackerRank
+          </a>
         </div>
       </header>
 
